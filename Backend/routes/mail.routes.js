@@ -23,6 +23,7 @@ router.post("/send-bulk-mails", async (req, res) => {
         <b>Team Puzzle Bite</b>
         `
       );
+      console.log(`Email sent to ${email}`);
     }
 
     res.json({
